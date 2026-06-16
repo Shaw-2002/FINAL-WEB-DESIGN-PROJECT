@@ -1,0 +1,132 @@
+================================================================================
+NOTE ON FORMATTING: 
+As requested, this is a plain text (.txt) file. Plain text files do not support embedded fonts natively. 
+Before printing or submitting this document, please open it in Microsoft Word, Google Docs, 
+or Notepad, select all text (Ctrl+A), and change the font to:
+Font Family: Tahoma
+Font Size: 12
+================================================================================
+
+PROJECT DOCUMENTATION: Salone EduConnect
+--------------------------------------------------------------------------------
+
+TABLE OF CONTENTS
+1. Introduction
+2. Problem Description
+3. System Design and Architecture
+4. Features and Functionality
+5. Technical Implementation
+6. Project Links and Deployment
+7. Appendix: Printed Screenshots
+
+--------------------------------------------------------------------------------
+1. INTRODUCTION
+--------------------------------------------------------------------------------
+Salone EduConnect is a comprehensive, responsive web-based platform designed to address educational disparities in Sierra Leone. It serves as a digital hub connecting students and teachers, providing critical learning resources, and enabling remote mentorship. This project was developed as a fully functional frontend prototype to demonstrate the use of modern web technologies to solve real-world problems in the Sierra Leonean context.
+
+This document outlines the core problem the platform addresses, details the system's architecture and design choices, and provides a breakdown of implemented features in accordance with the project requirements.
+
+--------------------------------------------------------------------------------
+2. PROBLEM DESCRIPTION
+--------------------------------------------------------------------------------
+Sierra Leone faces significant challenges within its education sector, specifically concerning the equitable distribution of high-quality learning materials and access to experienced educators. The primary issues include:
+
+A. Resource Scarcity in Rural Areas:
+Students outside of the major urban centers (such as Freetown, Bo, and Kenema) often lack access to up-to-date textbooks, past examination papers, and supplementary study guides. This resource gap severely impacts their ability to prepare for crucial national exams like the National Primary School Examination (NPSE), Basic Education Certificate Examination (BECE), and the West African Senior School Certificate Examination (WASSCE).
+
+B. The Educator Divide:
+There is an unequal distribution of highly qualified teachers across the country. Many expert educators are concentrated in the capital, leaving rural schools understaffed or heavily reliant on uncertified volunteer teachers. Students in these areas have limited opportunities for mentorship or advanced tutoring.
+
+Salone EduConnect solves this problem by providing a centralized, accessible digital repository of educational resources and a networking platform that connects students in remote areas with volunteer teachers across the country.
+
+--------------------------------------------------------------------------------
+3. SYSTEM DESIGN AND ARCHITECTURE
+--------------------------------------------------------------------------------
+The system is designed to be lightweight, highly responsive, and accessible. Given the context of Sierra Leone, where internet connectivity can be slow and mobile devices are the primary means of accessing the web, the architecture prioritizes performance and mobile-first design.
+
+A. Frontend Architecture:
+The application is built using standard web technologies:
+- Structure (HTML5): Semantic HTML elements (<header>, <nav>, <section>, <footer>) are utilized to provide a clear, accessible document structure. This ensures screen readers can parse the site effectively.
+- Presentation (CSS3): The stylesheet employs modern design principles. CSS Variables (Custom Properties) handle the color scheme, while CSS Flexbox and CSS Grid are used extensively for responsive layouts (e.g., the features grid and the navigation bar).
+- Behavior (JavaScript): Vanilla JavaScript handles all client-side interactivity, ensuring no heavy third-party libraries slow down the page load.
+
+B. Component Breakdown:
+1. Responsive Navigation Bar: Features a sticky header with a smooth transition upon scroll and a mobile-friendly "hamburger" menu that toggles the navigation links on smaller screens.
+2. Hero Section: Displays a compelling call-to-action alongside a high-quality contextual image representing digital learning in Sierra Leone.
+3. Features Area: Uses a grid layout to highlight the platform's main offerings (Curated Resources, Expert Tutors, Accessibility).
+4. Registration Form: A styled, client-side validated form allowing users to select their role (Student or Teacher) and submit their information.
+
+C. Design Philosophy:
+The design utilizes a modern, engaging color palette featuring vibrant blues and purples on a dark background (Slate). This provides high contrast for readability and gives the platform a premium, professional appearance.
+
+--------------------------------------------------------------------------------
+4. FEATURES AND FUNCTIONALITY
+--------------------------------------------------------------------------------
+The website incorporates all required functionalities as specified in the project prompt:
+
+A. Responsive Design:
+The layout fluidly adapts from large desktop monitors down to small mobile phone screens. Media queries (specifically targeting screens under 900px) convert horizontal layouts into vertical stacks, making the site fully mobile-responsive.
+
+B. Navigation System:
+Smooth scrolling is implemented for all navigation links. The navbar allows users to easily jump to the Home, Features, or Registration sections without reloading the page.
+
+C. Images and Media:
+A high-quality hero image is integrated to visually reinforce the educational theme.
+
+D. Form (Registration/Contact):
+A fully functional registration form is included. It captures the user's Full Name, Email, Role (via a dropdown select menu), and a personalized message. The form elements are styled consistently with the platform's theme.
+
+E. Basic JavaScript Interaction:
+JavaScript brings interactivity to the site by:
+- Toggling the mobile navigation menu.
+- Adding a visual "scrolled" state to the navigation bar when the user scrolls down the page.
+- Implementing smooth scrolling for anchor links.
+- Intercepting the form submission, preventing a page reload, validating the inputs, and displaying a dynamic success message that automatically fades out after 5 seconds.
+
+--------------------------------------------------------------------------------
+5. TECHNICAL IMPLEMENTATION
+--------------------------------------------------------------------------------
+File Structure:
+- index.html (Main structural document)
+- style.css (Styling and layout logic)
+- script.js (Interactivity and form handling)
+- hero_image.png (Contextual hero media)
+
+Font Specifications:
+Per the project guidelines, this text document should be formatted using the Tahoma font at size 12. 
+
+--------------------------------------------------------------------------------
+6. PROJECT LINKS AND DEPLOYMENT
+--------------------------------------------------------------------------------
+Repository Link:
+[INSERT YOUR GITHUB/GITLAB REPOSITORY LINK HERE]
+Example: https://github.com/student-name/salone-educonnect
+
+Live Deployed Website:
+[INSERT YOUR HOSTING LINK HERE]
+Example: https://salone-educonnect.netlify.app
+
+--------------------------------------------------------------------------------
+7. APPENDIX: PRINTED SCREENSHOTS
+--------------------------------------------------------------------------------
+(Instructions for printing: Please take screenshots of your website and paste them below before printing this document.)
+
+SCREENSHOT 1: The Hero Section and Navigation
+[ PASTE SCREENSHOT HERE ]
+Description: Shows the landing area, the "Salone EduConnect" logo, the primary call to action, and the hero image.
+
+SCREENSHOT 2: The Features Grid
+[ PASTE SCREENSHOT HERE ]
+Description: Displays the responsive CSS Grid highlighting the core features.
+
+SCREENSHOT 3: The Registration Form
+[ PASTE SCREENSHOT HERE ]
+Description: Shows the form fields. (Recommended: Take a screenshot showing the JavaScript success validation message after clicking submit).
+
+SCREENSHOT 4: Mobile Responsive View
+[ PASTE SCREENSHOT HERE ]
+Description: A screenshot of the website viewed in a mobile viewport, demonstrating the hamburger menu and stacked layout.
+
+================================================================================
+END OF DOCUMENTATION
+================================================================================

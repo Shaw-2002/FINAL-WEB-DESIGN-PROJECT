@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salone EduConnect</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <h2>Salone EduConnect</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#register">Register</a></li>
+            </ul>
+            <a href="#register" class="btn primary-btn nav-btn">Join Now</a>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge">Transforming Education</div>
+                <h1>Empowering Sierra Leone's Future Through <span>Digital Education</span></h1>
+                <p>Access high-quality learning resources, exam preparation materials, and connect with top educators across the country.</p>
+                <div class="hero-buttons">
+                    <a href="#register" class="btn primary-btn">Join Now</a>
+                    <a href="#features" class="btn outline-btn">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <img src="hero_image.png" alt="Students in Sierra Leone learning digitally" class="hero-image">
+            </div>
+        </div>
+    </header>
+
+    <section class="features" id="features">
+        <div class="container">
+            <div class="features-header">
+                <h2>Why Salone EduConnect?</h2>
+                <p>Bridging the gap between knowledge and accessibility for every student in Sierra Leone.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon-box green-icon">
+                        <span class="material-symbols-outlined">menu_book</span>
+                    </div>
+                    <h3>Curated Resources</h3>
+                    <p>Access digital textbooks, past papers, and study guides for NPSE, BECE, and WASSCE exams.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-box blue-icon">
+                        <span class="material-symbols-outlined">school</span>
+                    </div>
+                    <h3>Expert Tutors</h3>
+                    <p>Connect with experienced teachers for virtual tutoring and mentorship sessions across all subjects.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-box orange-icon">
+                        <span class="material-symbols-outlined">signal_cellular_alt</span>
+                    </div>
+                    <h3>Accessible Anywhere</h3>
+                    <p>Optimized for low-bandwidth connections, ensuring rural students can access materials anytime.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="container stats-container">
+            <div class="stat-item">
+                <div class="stat-number">10k+</div>
+                <div class="stat-label">STUDENTS</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">EDUCATORS</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">200+</div>
+                <div class="stat-label">SCHOOLS</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">95%</div>
+                <div class="stat-label">PASS RATE</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="registration" id="register">
+        <div class="container registration-container">
+            <div class="registration-content">
+                <h2>Join the Platform Today</h2>
+                <p>Take the first step towards academic excellence. Whether you're a student looking to excel or a teacher wanting to impact lives, Salone EduConnect is for you.</p>
+                <ul class="check-list">
+                    <li>
+                        <span class="material-symbols-outlined check-icon">check_circle</span>
+                        Free access to basic materials
+                    </li>
+                    <li>
+                        <span class="material-symbols-outlined check-icon">check_circle</span>
+                        Personalized learning dashboard
+                    </li>
+                    <li>
+                        <span class="material-symbols-outlined check-icon">check_circle</span>
+                        Weekly webinars with experts
+                    </li>
+                </ul>
+            </div>
+            <div class="form-container">
+                <form id="registrationForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="name@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="role">Role</label>
+                        <select id="role" name="role" required>
+                            <option value="student">Student</option>
+                            <option value="teacher">Teacher</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">How can this platform help you?</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Tell us about your learning goals..."></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn submit-btn">Submit Registration</button>
+                    <div id="successMessage" class="hidden">Thank you for registering! We'll be in touch soon.</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-left">
+                <h3>Salone EduConnect</h3>
+                <p>&copy; 2026 Salone EduConnect. Built for Sierra Leone.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact Us</a>
+                <a href="#">About</a>
+            </div>
+            <div class="footer-social">
+                <a href="#" class="social-icon"><span class="material-symbols-outlined">public</span></a>
+                <a href="#" class="social-icon"><span class="material-symbols-outlined">language</span></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
